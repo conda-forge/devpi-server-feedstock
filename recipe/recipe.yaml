@@ -10,7 +10,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/d/devpi-server/devpi_server-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/d/devpi-server/devpi_server-${{ version }}.tar.gz
   sha256: 5be0a927df691b9fa9eea37d8b534564e6b6ce7be72cbd044ea53d6ba1fa07ae
 
 build:
@@ -40,7 +40,7 @@ requirements:
     - argon2-cffi
     - attrs >=22.2.0
     - defusedxml
-    - devpi-common >3.6.0,<5
+    - devpi-common >=4.2.0,<5
     - httpx <1
     - itsdangerous >=0.24
     - lazy
@@ -54,7 +54,6 @@ requirements:
     - repoze.lru >=0.6
     - requests >=2.3.0
     - ruamel.yaml
-    - setuptools <=81
     - strenum
     - strictyaml
     - waitress >=1.0.1
